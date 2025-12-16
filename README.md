@@ -64,7 +64,7 @@ Tracks the last successful ETL run timestamp (watermark).
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/<your-username>/postgresql-incremental-etl.git
+https://github.com/Raghava800/postgresql-incremental-etl.git
 Execute the SQL file:
 
 sql
